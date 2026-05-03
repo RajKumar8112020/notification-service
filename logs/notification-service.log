@@ -1,0 +1,90 @@
+2026-05-01T15:35:20.829+05:30  INFO 37452 --- [notification-service] [main] c.e.n.NotificationServiceApplication     : Starting NotificationServiceApplication using Java 21.0.5 with PID 37452 (C:\Users\raj_kumargupta1\Desktop\Rajkumar\PIP-Projects\notification-service\target\classes started by RajKumargupta1 in C:\Users\raj_kumargupta1\Desktop\Rajkumar\PIP-Projects\notification-service)
+2026-05-01T15:35:20.830+05:30 DEBUG 37452 --- [notification-service] [main] c.e.n.NotificationServiceApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-05-01T15:35:20.830+05:30  INFO 37452 --- [notification-service] [main] c.e.n.NotificationServiceApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-05-01T15:35:21.709+05:30  INFO 37452 --- [notification-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-01T15:35:21.775+05:30  INFO 37452 --- [notification-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 1 JPA repository interface.
+2026-05-01T15:35:22.568+05:30  INFO 37452 --- [notification-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-01T15:35:22.577+05:30  INFO 37452 --- [notification-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-01T15:35:22.578+05:30  INFO 37452 --- [notification-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-05-01T15:35:22.650+05:30  INFO 37452 --- [notification-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-01T15:35:22.651+05:30  INFO 37452 --- [notification-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1773 ms
+2026-05-01T15:35:22.683+05:30  INFO 37452 --- [notification-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-01T15:35:22.894+05:30  INFO 37452 --- [notification-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:notificationdb user=SA
+2026-05-01T15:35:22.896+05:30  INFO 37452 --- [notification-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-01T15:35:22.904+05:30  INFO 37452 --- [notification-service] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:notificationdb'
+2026-05-01T15:35:23.154+05:30  INFO 37452 --- [notification-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-01T15:35:23.241+05:30  INFO 37452 --- [notification-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-05-01T15:35:23.283+05:30  INFO 37452 --- [notification-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-01T15:35:23.527+05:30  INFO 37452 --- [notification-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-01T15:35:23.564+05:30  WARN 37452 --- [notification-service] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-01T15:35:24.237+05:30  INFO 37452 --- [notification-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-01T15:35:24.266+05:30  INFO 37452 --- [notification-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-01T15:35:24.610+05:30  INFO 37452 --- [notification-service] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-01T15:35:25.288+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Registered notification senders: [SMS, EMAIL, PUSH]
+2026-05-01T15:35:25.669+05:30  WARN 37452 --- [notification-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-01T15:35:26.305+05:30  INFO 37452 --- [notification-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-05-01T15:35:26.315+05:30  INFO 37452 --- [notification-service] [main] c.e.n.NotificationServiceApplication     : Started NotificationServiceApplication in 5.957 seconds (process running for 6.363)
+2026-05-01T15:35:26.318+05:30  INFO 37452 --- [notification-service] [main] c.e.notification.config.DataInitializer  : Seeding sample notification data...
+2026-05-01T15:35:26.328+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Processing notification request: recipient=alice@example.com, channel=EMAIL, subject=Welcome to our platform!
+2026-05-01T15:35:26.411+05:30 DEBUG 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Persisted notification record id=1
+2026-05-01T15:35:26.411+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL] Attempting to send notification id=1 to recipient=alice@example.com
+2026-05-01T15:35:26.412+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.412+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK]  FROM    : noreply@company.com
+2026-05-01T15:35:26.412+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK]  TO      : alice@example.com
+2026-05-01T15:35:26.412+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK]  SUBJECT : Welcome to our platform!
+2026-05-01T15:35:26.412+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK]  BODY    : Hi Alice, thank you for signing up. Your account is ready.
+2026-05-01T15:35:26.412+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.412+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK] Notification id=1 delivered successfully (mock)
+2026-05-01T15:35:26.414+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Notification id=1 completed with status=SENT
+2026-05-01T15:35:26.430+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Processing notification request: recipient=+919876543210, channel=SMS, subject=OTP Verification
+2026-05-01T15:35:26.431+05:30 DEBUG 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Persisted notification record id=2
+2026-05-01T15:35:26.431+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS] Attempting to send notification id=2 to recipient=+919876543210
+2026-05-01T15:35:26.431+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.432+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK]  TO   : +919876543210
+2026-05-01T15:35:26.432+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK]  TEXT : OTP Verification: Your one-time password is 847291. Valid for 10 minutes.
+2026-05-01T15:35:26.432+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.432+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK] Notification id=2 delivered successfully (mock)
+2026-05-01T15:35:26.432+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Notification id=2 completed with status=SENT
+2026-05-01T15:35:26.434+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Processing notification request: recipient=device-token-abc123, channel=PUSH, subject=New Message
+2026-05-01T15:35:26.435+05:30 DEBUG 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Persisted notification record id=3
+2026-05-01T15:35:26.435+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.PushNotificationSender     : [PUSH] Attempting to send notification id=3 to device token=device-token-abc123
+2026-05-01T15:35:26.435+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.PushNotificationSender     : [PUSH-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.435+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.PushNotificationSender     : [PUSH-MOCK]  DEVICE  : device-token-abc123
+2026-05-01T15:35:26.435+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.PushNotificationSender     : [PUSH-MOCK]  TITLE   : New Message
+2026-05-01T15:35:26.435+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.PushNotificationSender     : [PUSH-MOCK]  BODY    : You have a new message from Bob. Tap to view.
+2026-05-01T15:35:26.435+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.PushNotificationSender     : [PUSH-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.436+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.PushNotificationSender     : [PUSH-MOCK] Notification id=3 delivered successfully (mock)
+2026-05-01T15:35:26.436+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Notification id=3 completed with status=SENT
+2026-05-01T15:35:26.437+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Processing notification request: recipient=bob@example.com, channel=EMAIL, subject=Your order has shipped
+2026-05-01T15:35:26.439+05:30 DEBUG 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Persisted notification record id=4
+2026-05-01T15:35:26.439+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL] Attempting to send notification id=4 to recipient=bob@example.com
+2026-05-01T15:35:26.440+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.440+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK]  FROM    : noreply@company.com
+2026-05-01T15:35:26.440+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK]  TO      : bob@example.com
+2026-05-01T15:35:26.440+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK]  SUBJECT : Your order has shipped
+2026-05-01T15:35:26.440+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK]  BODY    : Order #ORD-20240501 is on its way. Track it at company.com/track/ORD-20240501
+2026-05-01T15:35:26.440+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.440+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.EmailNotificationSender    : [EMAIL-MOCK] Notification id=4 delivered successfully (mock)
+2026-05-01T15:35:26.440+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Notification id=4 completed with status=SENT
+2026-05-01T15:35:26.441+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Processing notification request: recipient=+918765432100, channel=SMS, subject=Payment Confirmation
+2026-05-01T15:35:26.442+05:30 DEBUG 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Persisted notification record id=5
+2026-05-01T15:35:26.442+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS] Attempting to send notification id=5 to recipient=+918765432100
+2026-05-01T15:35:26.442+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.443+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK]  TO   : +918765432100
+2026-05-01T15:35:26.443+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK]  TEXT : Payment Confirmation: Payment of ₹2,499 received for Invoice INV-2024-0501. Thank you!
+2026-05-01T15:35:26.443+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK] ══════════════════════════════════════
+2026-05-01T15:35:26.443+05:30  INFO 37452 --- [notification-service] [main] c.e.n.channel.SmsNotificationSender      : [SMS-MOCK] Notification id=5 delivered successfully (mock)
+2026-05-01T15:35:26.444+05:30  INFO 37452 --- [notification-service] [main] c.e.n.s.impl.NotificationServiceImpl     : Notification id=5 completed with status=SENT
+2026-05-01T15:35:26.445+05:30  INFO 37452 --- [notification-service] [main] c.e.notification.config.DataInitializer  : Sample data seeded successfully.
+2026-05-01T15:36:07.389+05:30  INFO 37452 --- [notification-service] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-01T15:36:07.389+05:30  INFO 37452 --- [notification-service] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-01T15:36:07.391+05:30  INFO 37452 --- [notification-service] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-01T15:36:08.222+05:30  INFO 37452 --- [notification-service] [http-nio-8080-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 530 ms
+2026-05-01T15:38:17.916+05:30 DEBUG 37452 --- [notification-service] [http-nio-8080-exec-5] c.e.n.controller.NotificationController  : REST GET /100
+2026-05-01T15:38:17.920+05:30 DEBUG 37452 --- [notification-service] [http-nio-8080-exec-5] c.e.n.s.impl.NotificationServiceImpl     : Fetching notification by id=100
+2026-05-01T15:38:17.967+05:30  WARN 37452 --- [notification-service] [http-nio-8080-exec-5] c.e.n.exception.GlobalExceptionHandler   : Not found: Notification not found with id: 100
+2026-05-01T15:38:44.201+05:30 DEBUG 37452 --- [notification-service] [http-nio-8080-exec-6] c.e.n.controller.NotificationController  : REST GET /5
+2026-05-01T15:38:44.202+05:30 DEBUG 37452 --- [notification-service] [http-nio-8080-exec-6] c.e.n.s.impl.NotificationServiceImpl     : Fetching notification by id=5
+2026-05-01T17:37:26.006+05:30  INFO 37452 --- [notification-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-01T17:37:26.009+05:30  INFO 37452 --- [notification-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-01T17:37:26.011+05:30  INFO 37452 --- [notification-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
